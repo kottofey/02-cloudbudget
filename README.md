@@ -1,3 +1,3 @@
-# Сайт хостинга
+# Сайт онлайн бюджета
 
-[Ссылка на макет](https://www.figma.com/design/uO5mEiwwDmGi7bPL1ub248/Landing-page-for-Hosting-Company--Community-?node-id=2-38&t=rD0yK72bfsTmtApH-0)
+[Ссылка на макет](https://www.figma.com/design/LEIvW1Fto9RhleE6rg8JRV/Cloudbudget?node-id=1-3&t=B3IyGOlanyCiYC0V-0)

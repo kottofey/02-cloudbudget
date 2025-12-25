@@ -1,0 +1,42 @@
+{
+  "name": "00-builders",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "kottofey",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "vite:build": "vite build",
+    "lint:html": "npx eslint index.html --fix",
+    "lint": "npx eslint src/**/*.{js,ts} --fix",
+    "stylelint": "npx stylelint **/*.{css,scss} --fix",
+    "deploy": "vite build && rsync -avz --delete -e 'ssh -i /home/kottofey/.ssh/sphere' ./dist/ kottofey@myvps:/var/www/html/cloudbudget.romeokontakt.ru/"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@html-eslint/eslint-plugin": "^0.51.0",
+    "@html-eslint/parser": "^0.51.0",
+    "@html-eslint/types": "^0.52.0",
+    "@tsconfig/node24": "^24.0.3",
+    "@types/node": "^25.0.3",
+    "eslint": "^9.39.2",
+    "eslint-import-resolver-typescript": "^4.4.4",
+    "eslint-plugin-import": "^2.32.0",
+    "glob": "^13.0.0",
+    "jiti": "^2.6.1",
+    "postcss-html": "^1.8.0",
+    "prettier": "^3.7.4",
+    "sass-embedded": "^1.97.0",
+    "stylelint": "^16.26.1",
+    "stylelint-config-property-sort-order-smacss": "^10.0.0",
+    "stylelint-config-recommended": "^17.0.0",
+    "stylelint-config-recommended-scss": "^16.0.2",
+    "stylelint-order": "^7.0.0",
+    "stylelint-scss": "^6.13.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.50.0",
+    "vite": "^7.3.0",
+    "vite-plugin-html": "^3.2.2"
+  }
+}

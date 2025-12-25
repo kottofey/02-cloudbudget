@@ -1,0 +1,39 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+  font-family: 'Lato', 'Roboto', 'Verdana', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+ul,
+li,
+body,
+p,
+button {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: none;
+}
+
+a,
+a:visited {
+  text-decoration: unset;
+  color: unset;
+  background-color: unset;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  all: unset;
+}
