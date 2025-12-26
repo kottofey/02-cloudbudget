@@ -1,1 +1,103 @@
 @use '../globals' as *;
+
+.contacts {
+  display: flex;
+  width: 100%;
+  min-height: 500px;
+
+  justify-content: center;
+  align-items: center;
+
+  &__wrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    max-width: $wrapper-width;
+  }
+
+  &__description {
+    display: flex;
+    flex-direction: column;
+    //justify-content: center;
+    height: 100%;
+  }
+
+  &__title {
+    display: flex;
+    font-size: 36px;
+    font-weight: 600;
+  }
+
+  &__text {
+    margin-top: 50px;
+    font-size: 14px;
+    width: 434px;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    row-gap: 30px;
+
+    width: 600px;
+  }
+
+  &__full-name {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    column-gap: 30px;
+  }
+
+  &__form-input {
+    display: flex;
+    position: relative;
+    height: 60px;
+    //min-width: 255px;
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 20px;
+  }
+
+  &__form-select {
+    display: flex;
+    position: relative;
+    height: 60px;
+    width: 255px;
+    border-radius: 6px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    outline: none;
+    background-color: $color-white;
+  }
+
+  &__form-label {
+    display: flex;
+    position: relative;
+    width: 100%;
+  }
+
+  &__form-label > span {
+    display: flex;
+    position: absolute;
+    z-index: 1;
+    color: rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+    top: 20px;
+    left: 20px;
+  }
+
+  &__form-button {
+    width: 160px;
+    height: 50px;
+    color: $color-white;
+    background-color: $color-accent;
+    border-radius: 6px;
+    text-transform: uppercase;
+    font-size: 14px;
+  }
+}

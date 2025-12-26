@@ -17,10 +17,10 @@ const showFlag = (lang: "ru" | "en") => {
 // -----------------------------------------------------------------------------
 // Listeners
 // -----------------------------------------------------------------------------
-
 langSelect?.addEventListener("change", (e: Event) => {
   const target = e.target;
-  if (target !== null && target instanceof HTMLInputElement) {
+
+  if (target !== null && target instanceof HTMLSelectElement) {
     showFlag(target.value as "ru" | "en");
   }
 });
