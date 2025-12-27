@@ -1,5 +1,6 @@
 // General
 $wrapper-width: 1440px;
+$menu-width: 1000px;
 $numbers-block-shift: 150px;
 
 // Colors
@@ -10,6 +11,7 @@ $color-menu-gradient1: #D52047cc;
 $color-menu-gradient2: #EE3D1Bcc;
 
 $color-features-bg: #fafafa;
+$color-footer-bg: #fafafa;
 
 $color-gray: #999999;
 $color-white: #FFFFFF;
@@ -22,10 +24,10 @@ $img-tech-2: url("../../assets/technology/t2.svg");
 $img-tech-3: url("../../assets/technology/t3.svg");
 $img-tech-4: url("../../assets/technology/t4.svg");
 
-$url-app-bg-left: url("../../assets/app/left.jpg");
-$url-app-bg-right: url("../../assets/app/right.jpg");
-
 // Elements
 $feature-card-shadow: #0000001A 0 5px 30px 0;
 
 $color-tech-card-num: #10101014;
+
+$color-contact-input-border: #333333;
+$color-contact-input-text: #13274380;

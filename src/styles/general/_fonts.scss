@@ -1,22 +1,11 @@
-/* Font Awesome v7*/
-@font-face {
-  font-family: 'Font Awesome';
+/* Webfont: Lato-Regular */@font-face {
+  font-family: 'LatoWeb';
   font-style: normal;
-  src: url('/fonts/fa-regular-400.woff2') format('woff2');
-}
-
-
-/* Font Awesome v4*/
-@font-face {
-  font-family: 'Font Awesome v4';
-  font-style: normal;
-  src: url('/fonts/fontawesome-webfont.woff2') format('woff2');
-}
-
-
-/* Font Poppins*/
-@font-face {
-  font-family: 'Poppins';
-  font-style: normal;
-  src: url('/fonts/Poppins-VariableFont_wght.otf') format('opentype');
+  font-weight: normal;
+  text-rendering: optimizeLegibility;
+  src: url('/fonts/Lato-Regular.eot'); /* IE9 Compat Modes */
+  src: url('/fonts/Lato-Regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+  url('/fonts/Lato-Regular.woff2') format('woff2'), /* Modern Browsers */
+  url('/fonts/Lato-Regular.woff') format('woff'), /* Modern Browsers */
+  url('/fonts/Lato-Regular.ttf') format('truetype');
 }

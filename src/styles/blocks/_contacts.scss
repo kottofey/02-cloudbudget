@@ -2,51 +2,62 @@
 
 .contacts {
   display: flex;
-  width: 100%;
-  min-height: 500px;
+  align-items: center;
+  //margin-top: 94px;
 
   justify-content: center;
-  align-items: center;
+  width: 100%;
+  min-height: 500px;
+  padding: 50px 0;
 
   &__wrapper {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
+
+    justify-content: center;
     max-width: $wrapper-width;
+    padding: 0 10px;
+    row-gap: 40px;
   }
 
   &__description {
     display: flex;
     flex-direction: column;
-    //justify-content: center;
     height: 100%;
   }
 
   &__title {
     display: flex;
+
     font-size: 36px;
     font-weight: 600;
   }
 
   &__text {
-    margin-top: 50px;
-    font-size: 14px;
     width: 434px;
+    margin-top: 50px;
+
+    font-size: 14px;
   }
 
   &__form {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    width: 100%;
+
+    max-width: 600px;
 
     row-gap: 30px;
-
-    width: 600px;
   }
 
   &__full-name {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
+    row-gap: 30px;
+
     justify-content: space-between;
     width: 100%;
     column-gap: 30px;
@@ -55,49 +66,92 @@
   &__form-input {
     display: flex;
     position: relative;
-    height: 60px;
-    //min-width: 255px;
     width: 100%;
-    border-radius: 6px;
-    border: 1px solid rgba(0, 0, 0, 0.2);
+    height: 60px;
     padding: 20px;
+
+    border: 1px solid $color-contact-input-border;
+    border-radius: 6px;
+
+    font-size: 16px;
+
+    &:focus {
+      outline: none;
+    }
   }
 
   &__form-select {
     display: flex;
     position: relative;
-    height: 60px;
     width: 255px;
-    border-radius: 6px;
-    border: 1px solid rgba(0, 0, 0, 0.2);
+    height: 60px;
     padding: 20px;
+
+    border: 1px solid $color-contact-input-border;
+    border-radius: 6px;
     outline: none;
+
     background-color: $color-white;
+
+    font-size: 16px;
   }
 
   &__form-label {
     display: flex;
     position: relative;
     width: 100%;
+    //max-width: 100px;
+
+    &--full-name {
+      max-width: 285px;
+
+
+      @media screen and (width < 1020px) {
+        max-width: unset;
+      }
+    }
   }
 
   &__form-label > span {
     display: flex;
     position: absolute;
     z-index: 1;
-    color: rgba(0, 0, 0, 0.5);
-    pointer-events: none;
     top: 20px;
     left: 20px;
+
+    transition: top 100ms ease;
+
+    color: $color-contact-input-text;
+
+    pointer-events: none;
+  }
+
+  &__form-label > input:not(:placeholder-shown) + span {
+    position: absolute;
+    z-index: 1;
+    top: -10px;
+
+    background-color: $color-white;
+  }
+
+  &__form-label > select + span {
+    position: absolute;
+    z-index: 1;
+    top: -10px;
+
+    background-color: $color-white;
   }
 
   &__form-button {
     width: 160px;
     height: 50px;
-    color: $color-white;
-    background-color: $color-accent;
+
     border-radius: 6px;
-    text-transform: uppercase;
+
+    background-color: $color-accent;
+
+    color: $color-white;
     font-size: 14px;
+    text-transform: uppercase;
   }
 }

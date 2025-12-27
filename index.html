@@ -17,8 +17,7 @@
 <div class="header">
     <div class="header__wrapper">
         <div class="header__menubar">
-            <a href="https://romeokontakt.ru"><img alt="Cloudbudget Logo" class="header__logo"
-                                                   src="/src/assets/header/logo.png"></a>
+            <a href="https://romeokontakt.ru"><img alt="Cloudbudget Logo" class="header__logo" src="/src/assets/header/logo.png"></a>
             <ul class="header__menu">
                 <li class="header__menu-item"><a href="#">overview</a></li>
                 <li class="header__menu-item"><a href="#">features</a></li>
@@ -58,12 +57,16 @@
 <!--  Video  -->
 
 <div class="video">
+<div class="video__wrapper">
     <div class="video__description">
         <h2 class="video__title">Easy to Use Cloud Budget Management Software</h2>
         <p class="video__text">Our software is made so you can access and manage your budget and expenses online at any time from any device. It provides detailed income and expense reports with graphs so you can easilly see your spending patterns and budget at a glance. Read below to find out more.</p>
         <p class="video__text video__text--learn-more">Learn More</p>
     </div>
-    <div class="video__preview"><img alt="Video preview" src="/src/assets/video/pic1.jpg" /></div>
+    <div class="video__preview">
+        <img alt="Video preview" src="/src/assets/video/pic1.jpg" />
+    </div>
+</div>
 
 </div>
 
@@ -191,32 +194,32 @@
         </div>
 
         <form action="#" class="contacts__form">
+            <!--  Full Name  -->
             <div class="contacts__full-name">
-                <label for="firstname" class="contacts__form-label">
+                <label class="contacts__form-label contacts__form-label--full-name" for="firstname">
+                    <input class="contacts__form-input" id="firstname" name="firstname" placeholder="" type="text" />
                     <span>First Name</span>
-                    <input class="contacts__form-input" id="firstname" name="firstname" type="text" />
                 </label>
 
-                <label for="lastname" class="contacts__form-label">
+                <label class="contacts__form-label contacts__form-label--full-name" for="lastname">
+                    <input class="contacts__form-input" id="lastname" name="lastname" placeholder="" type="text" />
                     <span>Last Name</span>
-                    <input class="contacts__form-input" id="lastname" name="lastname" type="text" />
                 </label>
             </div>
 
-            <label for="phone" class="contacts__form-label">
+            <label class="contacts__form-label" for="phone">
+                <input class="contacts__form-input" id="phone" name="phone" placeholder="" type="tel" />
                 <span>Phone Number</span>
-                <input class="contacts__form-input" id="phone" name="phone" type="tel" />
             </label>
 
-            <label for="service" class="contacts__form-label">
-                <span>Select Service</span>
-
+            <label class="contacts__form-label" for="service">
                 <select class="contacts__form-select" id="service" name="service">
-                    <option value="servce1">Service 1</option>
-                    <option value="servce2">Service 2</option>
-                    <option value="servce3">Service 3</option>
-                    <option value="servce4">Service 4</option>
+                    <option label="Service 1" value="servce1"></option>
+                    <option label="Service 2" value="servce2"></option>
+                    <option label="Service 3" value="servce3"></option>
+                    <option label="Service 4" value="servce4"></option>
                 </select>
+                <span>Select Service</span>
             </label>
 
             <button class="contacts__form-button" type="button">Submit now</button>
@@ -226,7 +229,41 @@
 
 <!--  footer  -->
 <footer class="footer">
-    Footer
+    <div class="footer__wrapper">
+        <div class="footer__section">
+            <h3 class="footer__title">Address</h3>
+            <p class="footer__text">Pipang Ltd, Griva Digeni, <br>
+                81-83 Jacovides Tower, 1st Floor <br>
+                1090 Picosia USA</p>
+        </div>
+        <div class="footer__section">
+            <h3 class="footer__title">Services</h3>
+            <ul>
+                <li><a href="#">Overview</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Technology</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy</a></li>
+            </ul>
+        </div>
+        <div class="footer__section footer__section--contact">
+            <h3 class="footer__title">Get in Touch</h3>
+            <a href="mailto:info@cloudbudget.com">info@cloudbudget.com</a>
+            <a href="tel:+18447217120">+1 844-721-7120</a>
+            <div class="footer__section footer__section--social">
+                <a href="#"><img alt="FB" src="/src/assets/footer/fb.png"></a>
+                <a href="#"><img alt="IN" src="/src/assets/footer/ln.png"></a>
+                <a href="#"><img alt="TW" src="/src/assets/footer/tw.png"></a>
+            </div>
+        </div>
+        <div class="footer__section">
+            <h3 class="footer__title">We Support</h3>
+            <img alt="Visa MasterCard" src="/src/assets/footer/secure.png">
+        </div>
+
+    </div>
+    <p class="footer__copy">Copyright 2026 CloudBudget</p>
+
 </footer>
 
 <script src="/src/scripts/index.ts" type="module"></script>

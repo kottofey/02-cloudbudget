@@ -2,13 +2,14 @@
 
 .app {
   display: flex;
-
-  width: 100%;
-  padding: 50px 80px;
   align-items: center;
   justify-content: center;
-  background-color: $color-accent;
+
+  width: 100%;
   min-height: 500px;
+  padding: 50px 80px;
+
+  background-color: $color-accent;
 
   &__wrapper {
     display: flex;
@@ -20,6 +21,7 @@
     height: 100%;
 
     row-gap: 50px;
+
     column-gap: 30px;
   }
 
@@ -32,32 +34,32 @@
 
   &__swiper-slide {
     display: flex;
-
-    height: 207px;
     width: 355px;
 
-    border-radius: 16px;
+    height: 207px;
     overflow: hidden;
+
+    border-radius: 16px;
     object-fit: cover;
   }
 
   &__description {
-    width: 450px;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    width: 450px;
     row-gap: 30px;
   }
 
   &__title {
+    color: $color-white;
     font-size: 36px;
     font-weight: 600;
-    color: $color-white;
   }
 
   &__text {
-    font-size: 14px;
     color: $color-white;
+    font-size: 14px;
   }
 
   &__apps {

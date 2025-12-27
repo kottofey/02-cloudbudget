@@ -6,7 +6,8 @@ html {
 *:before,
 *:after {
   box-sizing: inherit;
-  font-family: 'Lato', 'Roboto', 'Verdana', sans-serif;
+
+  font-family: 'LatoWeb', 'Roboto', 'Verdana', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -18,15 +19,18 @@ p,
 button {
   margin: 0;
   padding: 0;
-  list-style: none;
+
   border: none;
+
+  list-style: none;
 }
 
 a,
 a:visited {
-  text-decoration: unset;
-  color: unset;
   background-color: unset;
+
+  color: unset;
+  text-decoration: unset;
 }
 
 h1,

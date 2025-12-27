@@ -6,6 +6,7 @@
   align-items: center;
   width: 100%;
   height: 782px;
+
   background-image: linear-gradient(to right, $color-menu-gradient1, $color-menu-gradient2),
   $url-header-bg;
   background-repeat: no-repeat;
@@ -16,93 +17,120 @@
     display: flex;
     flex-direction: column;
     width: 100%;
-    max-width: $wrapper-width;
-
-    padding: 55px 165px 0;
+    max-width: $menu-width;
+    padding: 55px 10px 0;
+    //padding: 55px 165px 0;
   }
 
 
   &__menubar {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
-    height: 30px;
+    justify-content: center;
+    min-height: 30px;
+    column-gap: 15px;
+    row-gap: 15px;
   }
 
   &__logo {
     display: flex;
-    height: 29px;
     width: 172px;
+    height: 29px;
   }
 
   &__menu {
     display: flex;
-    flex-direction: row;
-    justify-content: center;
 
     flex: 14;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 20px;
+
+    color: $color-white;
     font-weight: 700;
     text-transform: uppercase;
-    color: $color-white;
-    column-gap: 20px;
+    row-gap: 20px;
+  }
+
+  &__menu-item {
+    display: flex;
+    flex-wrap: nowrap;
+
+    align-items: center;
+
+    & > a {
+      display: flex;
+      flex-wrap: nowrap;
+    }
   }
 
 
   &__title {
+    display: flex;
+    justify-content: center;
+    margin-top: 140px;
+
+    color: $color-white;
     font-size: 72px;
     font-weight: 700;
     letter-spacing: 5px;
     text-transform: uppercase;
-    color: $color-white;
-    display: flex;
-    justify-content: center;
-    margin-top: 140px;
   }
 
   &__subtitle {
+    align-self: center;
+    width: 540px;
+    margin-top: 40px;
+
+    color: $color-white;
     font-size: 24px;
     font-weight: 600;
-    color: $color-white;
-    width: 540px;
     text-align: center;
-    align-self: center;
-    margin-top: 40px;
   }
 
   &__lang {
-    margin-right: 20px;
-    height: 30px;
-    width: 96px;
-    position: relative;
-
     display: flex;
+    position: relative;
+    min-width: 96px;
+    height: 30px;
+    margin-right: 20px;
 
     & select {
       all: unset;
-      appearance: none;
-      -webkit-appearance: none;
-      -moz-appearance: none;
       display: flex;
-      text-align: center;
       align-items: center;
       justify-content: center;
-      color: $color-white;
       width: 100%;
-      font-size: 14px;
+      min-width: 96px;
+
       outline: none;
+
+      color: $color-white;
+      font-size: 14px;
+      text-align: center;
+
       user-select: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
     }
 
     &::after {
       content: "▼";
+
       position: absolute;
       top: 50%;
       right: 12px;
+
       transform: translateY(-50%) scaleX(1.5);
-      pointer-events: none;
+
       color: $color-white;
       font-size: 16px;
+
+      pointer-events: none;
     }
 
     &--hide-flag {
@@ -112,6 +140,7 @@
     &--flag {
       position: absolute;
       height: 100%;
+
       pointer-events: none;
     }
   }
@@ -120,27 +149,33 @@
     display: flex;
 
     &--login {
-      width: 100px;
-      height: 40px;
-      background-color: transparent;
-      border: 1px solid $color-white;
-      border-radius: 6px;
       align-items: center;
       justify-content: center;
+      width: 100px;
+      height: 40px;
+
+      border: 1px solid $color-white;
+      border-radius: 6px;
+
+      background-color: transparent;
+
       color: $color-white;
       font-size: 14px;
     }
 
     &--signup {
-      height: 50px;
-      width: 160px;
-      color: $color-accent;
-      border-radius: 6px;
-      align-self: center;
       align-items: center;
+      align-self: center;
       justify-content: center;
+      width: 160px;
+      height: 50px;
       margin-top: 80px;
+
+      border-radius: 6px;
+
       background-color: $color-white;
+
+      color: $color-accent;
 
       font-size: 14px;
       font-weight: 600;
